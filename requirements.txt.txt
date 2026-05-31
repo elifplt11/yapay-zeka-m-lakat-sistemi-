@@ -1,0 +1,2 @@
+pandas : (dataset okumak için)
+re : Metin işleme, kelime bulma için (Python ile birlikte geldiğinden yüklemeye gerek yoktu)
